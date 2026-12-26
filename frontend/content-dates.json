@@ -1,10 +1,10 @@
 {
   "/": {
-    "hash": "da1451226021b38e",
+    "hash": "8ff45c93228fa66f",
     "lastmod": "2026-12-26"
   },
   "/en": {
-    "hash": "26c6f698a72a48f9",
+    "hash": "d2a2b4e289c06cbc",
     "lastmod": "2026-12-26"
   },
   "/sobre": {
@@ -16,12 +16,12 @@
     "lastmod": "2026-12-26"
   },
   "/projetos": {
-    "hash": "8f93675d5bdf8701",
-    "lastmod": "2026-12-25"
+    "hash": "e83202854f81752d",
+    "lastmod": "2026-12-26"
   },
   "/en/projects": {
-    "hash": "636cace0b13ecc70",
-    "lastmod": "2026-12-25"
+    "hash": "b2d4cffd14655cc0",
+    "lastmod": "2026-12-26"
   },
   "/blog": {
     "hash": "996e402b8e06667f",
@@ -40,51 +40,43 @@
     "lastmod": "2026-12-26"
   },
   "/projetos/wescley-dev": {
-    "hash": "75eb2123156b9342",
-    "lastmod": "2026-12-25"
+    "hash": "b01638983f210d48",
+    "lastmod": "2026-12-26"
   },
   "/en/projects/wescley-dev": {
-    "hash": "f4e1000d56a4a0c7",
-    "lastmod": "2026-12-25"
+    "hash": "448daeca69a2553d",
+    "lastmod": "2026-12-26"
+  },
+  "/projetos/blunderlog": {
+    "hash": "1d770d17636daaf9",
+    "lastmod": "2026-12-26"
+  },
+  "/en/projects/blunderlog": {
+    "hash": "140b62bffb4d2dee",
+    "lastmod": "2026-12-26"
+  },
+  "/projetos/seo-geo-completo": {
+    "hash": "535fce8cfe92b81c",
+    "lastmod": "2026-12-26"
+  },
+  "/en/projects/seo-geo-completo": {
+    "hash": "c0b8697b30ea050b",
+    "lastmod": "2026-12-26"
   },
   "/projetos/rede-social-django": {
-    "hash": "239ffccbcb6fa013",
-    "lastmod": "2026-12-25"
+    "hash": "c828a8b9f07a84ab",
+    "lastmod": "2026-12-26"
   },
   "/en/projects/rede-social-django": {
-    "hash": "b517ae9adb4bdb5b",
-    "lastmod": "2026-12-25"
+    "hash": "003b47bbae0d585e",
+    "lastmod": "2026-12-26"
   },
   "/projetos/lumiere": {
-    "hash": "1c89a78ec5a516c5",
-    "lastmod": "2026-12-25"
+    "hash": "be6c14ace44ce701",
+    "lastmod": "2026-12-26"
   },
   "/en/projects/lumiere": {
-    "hash": "4033882607d27fb8",
-    "lastmod": "2026-12-25"
-  },
-  "/projetos/visao-robo-c": {
-    "hash": "53de955caa85c833",
-    "lastmod": "2026-12-25"
-  },
-  "/en/projects/visao-robo-c": {
-    "hash": "9a8b64a0944eb73a",
-    "lastmod": "2026-12-25"
-  },
-  "/projetos/processador-mips-verilog": {
-    "hash": "54d6b68bd08194a7",
-    "lastmod": "2026-12-25"
-  },
-  "/en/projects/processador-mips-verilog": {
-    "hash": "45754a895ad85e18",
-    "lastmod": "2026-12-25"
-  },
-  "/projetos/vila-da-folha-java": {
-    "hash": "ce6a65c32841edce",
-    "lastmod": "2026-12-25"
-  },
-  "/en/projects/vila-da-folha-java": {
-    "hash": "91993c549181e49a",
-    "lastmod": "2026-12-25"
+    "hash": "986ced4683b55b1a",
+    "lastmod": "2026-12-26"
   }
 }

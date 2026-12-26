@@ -4,8 +4,8 @@ import { getLocaleFromPath } from '../config/i18n';
 import { caseStudyPath, findCaseStudy } from '../data/caseStudies';
 import { PROJECTS_EN, PROJECTS_PT } from '../data/projects';
 
-const PROJECT_FILTERS_PT = ['Todos', 'Python', 'Java', 'Linguagem C', 'React', 'Verilog', 'SQL'] as const;
-const PROJECT_FILTERS_EN = ['All', 'Python', 'Java', 'C Language', 'React', 'Verilog', 'SQL'] as const;
+const PROJECT_FILTERS_PT = ['Todos', 'Flutter', 'Python', 'React', 'SQL'] as const;
+const PROJECT_FILTERS_EN = ['All', 'Flutter', 'Python', 'React', 'SQL'] as const;
 
 export function ProjetosPage() {
   const { pathname } = useLocation();
@@ -31,8 +31,8 @@ export function ProjetosPage() {
         <h1>{isEn ? 'Software Engineering Projects' : 'Projetos de Engenharia de Software'}</h1>
         <p className="lead">
           {isEn
-            ? 'Systems I built, from a MIPS processor in Verilog to web platforms. Each one has its case study.'
-            : 'Sistemas que desenvolvi, de um processador MIPS em Verilog a plataformas web. Cada um tem seu estudo de caso.'}
+            ? 'Systems I built, from web platforms to an Android app. Each one has its case study.'
+            : 'Sistemas que desenvolvi, de plataformas web a um app de Android. Cada um tem seu estudo de caso.'}
         </p>
       </header>
 
@@ -109,7 +109,7 @@ export function ProjetosPage() {
               </a>
               {project.demoUrl && (
                 <a href={project.demoUrl} target="_blank" rel="noopener noreferrer">
-                  {isEn ? 'Live site' : 'Site no ar'}
+                  {project.demoLabel ?? (isEn ? 'Live site' : 'Site no ar')}
                 </a>
               )}
             </div>

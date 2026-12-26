@@ -53,7 +53,7 @@ export function ProjectPage() {
           </a>
           {project.demoUrl && (
             <a className="btn btn-secondary" href={project.demoUrl} target="_blank" rel="noopener noreferrer">
-              {isEn ? 'Live site' : 'Site no ar'}
+              {project.demoLabel ?? (isEn ? 'Live site' : 'Site no ar')}
             </a>
           )}
         </div>
