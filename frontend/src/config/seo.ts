@@ -96,9 +96,9 @@ export const ROUTE_SEO: Record<string, RouteSeoMeta> = {
     ogType: 'profile',
   },
   '/projetos': {
-    title: 'Projetos de Software em Python, Java e C — Wescley Júnior',
+    title: 'Projetos de Software em Python, React e Flutter — Wescley Júnior',
     description:
-      'Projetos de desenvolvimento de software de Wescley Júnior em Python, Django REST, React, Java, C, SQL e Verilog com estudos de caso.',
+      'Projetos de desenvolvimento de software de Wescley Júnior em Flutter, Python, Django, React, TypeScript e SQL, com estudos de caso.',
     canonical: `${SITE_URL}/projetos`,
     ogType: 'website',
   },
@@ -133,7 +133,7 @@ export const ROUTE_SEO: Record<string, RouteSeoMeta> = {
   '/en/projects': {
     title: 'Software Projects & Case Studies — Wescley Júnior',
     description:
-      'Software engineering projects by Wescley Júnior in Python, Django REST, React, TypeScript, Java, C, SQL, and Verilog with technical case studies.',
+      'Software engineering projects by Wescley Júnior in Flutter, Python, Django, React, TypeScript and SQL, with case studies.',
     canonical: `${SITE_URL}/en/projects`,
     ogType: 'website',
   },

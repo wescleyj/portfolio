@@ -102,7 +102,7 @@ test('só a home declara o schema WebSite, com o nome do site', () => {
 test('a lista de projetos do schema tem itens', () => {
   for (const route of ['/projetos', '/en/projects']) {
     const list = jsonLd(pages.get(route)).find((s) => s['@type'] === 'CollectionPage').mainEntity;
-    assert.ok(list.itemListElement?.length >= 6, route);
+    assert.ok(list.itemListElement?.length >= 5, route);
     list.itemListElement.forEach((item, i) => {
       assert.equal(item.position, i + 1);
       assert.ok(item.url.startsWith('https://') && item.name, route);
