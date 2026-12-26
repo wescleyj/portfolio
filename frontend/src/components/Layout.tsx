@@ -155,6 +155,15 @@ export function Layout({ children }: LayoutProps) {
               </a>
             </li>
             <li>
+              <a
+                href={ENTITY.socialProfiles.orcid}
+                target="_blank"
+                rel="noopener noreferrer me"
+              >
+                ORCID
+              </a>
+            </li>
+            <li>
               <a href={ENTITY.socialProfiles.devto} target="_blank" rel="noopener noreferrer me">
                 DEV
               </a>

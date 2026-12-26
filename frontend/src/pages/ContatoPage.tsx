@@ -56,6 +56,11 @@ export function ContatoPage() {
             </a>
           </li>
           <li>
+            <a href={ENTITY.socialProfiles.orcid} target="_blank" rel="noopener noreferrer me">
+              ORCID — {isEn ? 'Researcher identifier' : 'Identificador de pesquisador'}
+            </a>
+          </li>
+          <li>
             <a href={ENTITY.socialProfiles.devto} target="_blank" rel="noopener noreferrer me">
               {isEn ? 'DEV Community — Technical articles' : 'DEV Community — Artigos técnicos'}
             </a>
