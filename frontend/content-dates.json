@@ -16,11 +16,11 @@
     "lastmod": "2026-12-23"
   },
   "/projetos": {
-    "hash": "8273223e1d00070e",
+    "hash": "e83202854f81752d",
     "lastmod": "2026-12-26"
   },
   "/en/projects": {
-    "hash": "d8f6757407fead0c",
+    "hash": "b2d4cffd14655cc0",
     "lastmod": "2026-12-26"
   },
   "/blog": {
@@ -40,67 +40,43 @@
     "lastmod": "2026-12-23"
   },
   "/projetos/wescley-dev": {
-    "hash": "8de598885bdc2c52",
+    "hash": "b01638983f210d48",
     "lastmod": "2026-12-26"
   },
   "/en/projects/wescley-dev": {
-    "hash": "8a0ce8caea4ea79d",
+    "hash": "448daeca69a2553d",
     "lastmod": "2026-12-26"
   },
   "/projetos/blunderlog": {
-    "hash": "36fd495b75eed3f7",
+    "hash": "1d770d17636daaf9",
     "lastmod": "2026-12-26"
   },
   "/en/projects/blunderlog": {
-    "hash": "a898cfb29dbcb65a",
+    "hash": "140b62bffb4d2dee",
     "lastmod": "2026-12-26"
   },
   "/projetos/seo-geo-completo": {
-    "hash": "0d8e216ebb0a36ef",
+    "hash": "535fce8cfe92b81c",
     "lastmod": "2026-12-26"
   },
   "/en/projects/seo-geo-completo": {
-    "hash": "d8d7e2b862e2893c",
+    "hash": "c0b8697b30ea050b",
     "lastmod": "2026-12-26"
   },
   "/projetos/rede-social-django": {
-    "hash": "9e50a76de8074aee",
+    "hash": "c828a8b9f07a84ab",
     "lastmod": "2026-12-26"
   },
   "/en/projects/rede-social-django": {
-    "hash": "f16a7bf1c1ddd85a",
+    "hash": "003b47bbae0d585e",
     "lastmod": "2026-12-26"
   },
   "/projetos/lumiere": {
-    "hash": "9132a7da38cdd920",
+    "hash": "be6c14ace44ce701",
     "lastmod": "2026-12-26"
   },
   "/en/projects/lumiere": {
-    "hash": "39662adbe5e78936",
-    "lastmod": "2026-12-26"
-  },
-  "/projetos/visao-robo-c": {
-    "hash": "2112e71fe4dd3267",
-    "lastmod": "2026-12-26"
-  },
-  "/en/projects/visao-robo-c": {
-    "hash": "57ab2882f691cf05",
-    "lastmod": "2026-12-26"
-  },
-  "/projetos/processador-mips-verilog": {
-    "hash": "6b0dd5c19322e28b",
-    "lastmod": "2026-12-26"
-  },
-  "/en/projects/processador-mips-verilog": {
-    "hash": "3dcb6bea2d75c936",
-    "lastmod": "2026-12-26"
-  },
-  "/projetos/vila-da-folha-java": {
-    "hash": "84e812c6ad53bd82",
-    "lastmod": "2026-12-26"
-  },
-  "/en/projects/vila-da-folha-java": {
-    "hash": "96dc03a2a6b143b0",
+    "hash": "986ced4683b55b1a",
     "lastmod": "2026-12-26"
   }
 }
