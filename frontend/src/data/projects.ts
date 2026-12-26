@@ -7,6 +7,8 @@ export interface ProjectItem {
   stack: string[];
   repoUrl: string;
   demoUrl?: string;
+  /** Texto do link de demonstração, quando não é um site no ar. */
+  demoLabel?: string;
   /** 800×500. Diagramas (SVG) invertem no modo escuro; capturas não. */
   image: { src: string; alt: string };
 }
@@ -25,6 +27,36 @@ export const PROJECTS_PT: ProjectItem[] = [
     image: { src: '/img/projetos/wescley-dev.webp', alt: 'Captura da página inicial do wescley.dev' },
     repoUrl: 'https://github.com/wescleyj/portfolio',
     demoUrl: 'https://wescley.dev',
+  },
+  {
+    slug: 'blunderlog',
+    title: 'Blunderlog — treino de xadrez com os seus erros',
+    summary:
+      'App de Android que mostra os erros que você mais repete no xadrez e ensina a fugir deles, analisando as partidas do Chess.com e do Lichess no próprio celular.',
+    problem:
+      'A análise de uma partida é lida e esquecida: falta juntar os erros de várias partidas e treinar os que se repetem.',
+    architecture:
+      'Flutter e Dart, com o Stockfish rodando no aparelho, a rede Maia calculada em Dart e revisão espaçada com FSRS.',
+    stack: ['Flutter', 'Dart', 'Android', 'Stockfish'],
+    image: { src: '/img/projetos/blunderlog.webp', alt: 'Três telas do Blunderlog: os pontos fracos, um flashcard no tabuleiro e os padrões de jogo' },
+    repoUrl: 'https://github.com/wescleyj/blunderlog-flutter',
+    demoUrl: 'https://github.com/wescleyj/blunderlog-flutter/releases/latest',
+    demoLabel: 'Baixar o APK',
+  },
+  {
+    slug: 'seo-geo-completo',
+    title: 'seo-geo-completo — skill de SEO e GEO para o Claude',
+    summary:
+      'Skill de código aberto que ensina o Claude a cuidar de SEO e de busca com IA, separando o que tem fonte oficial do que é só prática de mercado.',
+    problem:
+      'Dicas de SEO e GEO circulam sem fonte, e um assistente de IA pode repeti-las como se fossem regra.',
+    architecture:
+      'Regras em Markdown (obrigatório, proibido e sugestão), cada uma ligada à sua fonte, e dois scripts em Python sem dependências.',
+    stack: ['Python', 'Markdown', 'Claude Skills', 'SEO', 'GEO'],
+    image: { src: '/img/projetos/seo-geo-completo.svg', alt: 'Diagrama: fontes e estudos viram regras obrigatórias, proibidas e sugestões, reunidas na skill e em dois scripts' },
+    repoUrl: 'https://github.com/wescleyj/seo-geo-completo',
+    demoUrl: 'https://github.com/wescleyj/seo-geo-completo/releases/latest',
+    demoLabel: 'Baixar a skill',
   },
   {
     slug: 'rede-social-django',
@@ -107,6 +139,36 @@ export const PROJECTS_EN: ProjectItem[] = [
     image: { src: '/img/projetos/wescley-dev.webp', alt: 'Screenshot of the wescley.dev home page' },
     repoUrl: 'https://github.com/wescleyj/portfolio',
     demoUrl: 'https://wescley.dev/en',
+  },
+  {
+    slug: 'blunderlog',
+    title: 'Blunderlog — chess training from your own mistakes',
+    summary:
+      'Android app that shows the chess mistakes you repeat most and how to avoid them, analyzing your Chess.com and Lichess games on the phone itself.',
+    problem:
+      'A game review gets read and forgotten: what is missing is gathering mistakes across games and training the recurring ones.',
+    architecture:
+      'Flutter and Dart, with Stockfish running on the device, the Maia network computed in Dart and FSRS spaced repetition.',
+    stack: ['Flutter', 'Dart', 'Android', 'Stockfish'],
+    image: { src: '/img/projetos/blunderlog.en.webp', alt: 'Three Blunderlog screens: weak spots, a flashcard on the board and playing patterns' },
+    repoUrl: 'https://github.com/wescleyj/blunderlog-flutter',
+    demoUrl: 'https://github.com/wescleyj/blunderlog-flutter/releases/latest',
+    demoLabel: 'Download the APK',
+  },
+  {
+    slug: 'seo-geo-completo',
+    title: 'seo-geo-completo — an SEO and GEO skill for Claude',
+    summary:
+      'Open source skill that teaches Claude to handle SEO and AI search, separating what has an official source from what is just market practice.',
+    problem:
+      'SEO and GEO tips circulate without sources, and an AI assistant can repeat them as if they were rules.',
+    architecture:
+      'Rules in Markdown (required, forbidden and suggested), each tied to its source, plus two dependency-free Python scripts.',
+    stack: ['Python', 'Markdown', 'Claude Skills', 'SEO', 'GEO'],
+    image: { src: '/img/projetos/seo-geo-completo.en.svg', alt: 'Diagram: sources and studies become required, forbidden and suggested rules, gathered in the skill and two scripts' },
+    repoUrl: 'https://github.com/wescleyj/seo-geo-completo',
+    demoUrl: 'https://github.com/wescleyj/seo-geo-completo/releases/latest',
+    demoLabel: 'Download the skill',
   },
   {
     slug: 'rede-social-django',
