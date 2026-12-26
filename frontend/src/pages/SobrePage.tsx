@@ -119,6 +119,11 @@ export function SobrePage() {
               </a>
             </li>
             <li>
+              <a href={ENTITY.socialProfiles.orcid} target="_blank" rel="noopener noreferrer me">
+                ORCID — Researcher identifier
+              </a>
+            </li>
+            <li>
               <a href={ENTITY.socialProfiles.devto} target="_blank" rel="noopener noreferrer me">
                 DEV Community — Technical articles
               </a>
@@ -246,6 +251,11 @@ export function SobrePage() {
           <li>
             <a href={ENTITY.socialProfiles.lattes} target="_blank" rel="noopener noreferrer me">
               Currículo Lattes — Produção acadêmica e formação (CNPq)
+            </a>
+          </li>
+          <li>
+            <a href={ENTITY.socialProfiles.orcid} target="_blank" rel="noopener noreferrer me">
+              ORCID — Identificador de pesquisador
             </a>
           </li>
           <li>

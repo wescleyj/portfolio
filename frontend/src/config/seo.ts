@@ -77,6 +77,7 @@ export const ENTITY = {
     github: 'https://github.com/wescleyj',
     lattes: 'https://lattes.cnpq.br/4256258086457675',
     devto: 'https://dev.to/wescleyj',
+    orcid: 'https://orcid.org/0009-0008-3954-2882',
   },
 } as const;
 
@@ -206,6 +207,7 @@ function getActiveSameAs(): string[] {
     ENTITY.socialProfiles.github,
     ENTITY.socialProfiles.lattes,
     ENTITY.socialProfiles.devto,
+    ENTITY.socialProfiles.orcid,
   ];
 }
 
