@@ -4,6 +4,18 @@ const study: CaseStudy = {
   slug: 'blunderlog',
   languages: ['Dart'],
   coauthors: [],
+  articles: [
+    {
+      pt: {
+        slug: 'blunderlog-o-app-que-transforma-seus-erros-de-xadrez-em-treino',
+        title: 'Blunderlog: o app que transforma seus erros de xadrez em treino',
+      },
+      en: {
+        slug: 'blunderlog-the-app-that-turns-your-chess-mistakes-into-practice',
+        title: 'Blunderlog: the app that turns your chess mistakes into practice',
+      },
+    },
+  ],
   pt: {
     seoTitle: 'Blunderlog: app de xadrez que treina os seus erros',
     seoDescription: 'Estudo de caso do Blunderlog: app Android em Flutter que analisa partidas com o Stockfish no celular e transforma erros repetidos em flashcards.',

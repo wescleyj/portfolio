@@ -4,6 +4,18 @@ const study: CaseStudy = {
   slug: 'seo-geo-completo',
   languages: ['Python', 'Markdown'],
   coauthors: [],
+  articles: [
+    {
+      pt: {
+        slug: 'o-seo-perfeito-nao-existe-o-que-sobrou-depois-de-checar-as-fontes',
+        title: 'O SEO perfeito não existe: o que sobrou depois de checar as fontes',
+      },
+      en: {
+        slug: 'perfect-seo-does-not-exist-what-was-left-after-checking-sources',
+        title: "Perfect SEO doesn't exist: what was left after checking the sources",
+      },
+    },
+  ],
   pt: {
     seoTitle: 'seo-geo-completo: skill de SEO e GEO para o Claude',
     seoDescription: 'Estudo de caso de uma skill de código aberto para o Claude que separa regras de SEO e GEO com fonte oficial do que é só prática de mercado.',
